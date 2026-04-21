@@ -73,3 +73,21 @@ def test_parse_comparison_table():
     assert isinstance(first["fund_name"], str)
     assert len(first["fund_name"]) > 0
     assert isinstance(first["fund_id"], str)
+
+
+def test_scrape_comparison_table():
+    from main import scrape_comparison_table
+
+    fixture_html = load_fixture("comparison_page.html")
+    mock_response = Mock()
+    mock_response.text = fixture_html
+    mock_response.raise_for_status = Mock()
+
+    with patch("main.requests.get", return_value=mock_response) as mock_get:
+        rows = scrape_comparison_table()
+
+    mock_get.assert_called_once_with(
+        "https://www.supermarker.themarker.com/Gemel/CompareKupotGemel.aspx"
+    )
+    assert len(rows) > 100
+    assert rows[0]["fund_name"]

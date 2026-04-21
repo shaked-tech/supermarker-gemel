@@ -55,3 +55,9 @@ def parse_comparison_table(html):
         })
 
     return rows
+
+
+def scrape_comparison_table():
+    resp = requests.get(f"{BASE_URL}/Gemel/CompareKupotGemel.aspx")
+    resp.raise_for_status()
+    return parse_comparison_table(resp.text)
