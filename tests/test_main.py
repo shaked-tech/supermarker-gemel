@@ -46,3 +46,30 @@ def test_fetch_fund_list():
     assert len(funds) > 800
     assert funds[0]["id"]
     assert funds[0]["name"]
+
+
+def test_parse_comparison_table():
+    from main import parse_comparison_table
+
+    html = load_fixture("comparison_page.html")
+    rows = parse_comparison_table(html)
+
+    assert isinstance(rows, list)
+    assert len(rows) > 100
+
+    first = rows[0]
+    expected_keys = {
+        "fund_id",
+        "fund_name",
+        "monthly_yield",
+        "yield_1y",
+        "yield_3y",
+        "yield_5y",
+        "sharpe",
+        "mgmt_fee",
+        "net_assets",
+    }
+    assert set(first.keys()) == expected_keys
+    assert isinstance(first["fund_name"], str)
+    assert len(first["fund_name"]) > 0
+    assert isinstance(first["fund_id"], str)
