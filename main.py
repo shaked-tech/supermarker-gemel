@@ -61,3 +61,35 @@ def scrape_comparison_table():
     resp = requests.get(f"{BASE_URL}/Gemel/CompareKupotGemel.aspx")
     resp.raise_for_status()
     return parse_comparison_table(resp.text)
+
+
+def main():
+    print("=" * 70)
+    print("SuperMarker Gemel Scraper MVP")
+    print("=" * 70)
+
+    print("\n--- Fetching fund list from API ---")
+    funds = fetch_fund_list()
+    print(f"Found {len(funds)} funds via autocomplete API")
+
+    print("\n--- Scraping comparison table ---")
+    rows = scrape_comparison_table()
+    print(f"Scraped {len(rows)} funds from HTML table\n")
+
+    header = f"{'Name':<40} {'Month':>7} {'1Y':>7} {'3Y':>7} {'5Y':>7} {'Sharpe':>7} {'Fee':>7} {'Assets':>10}"
+    print(header)
+    print("-" * len(header))
+    for row in rows[:20]:
+        name = row["fund_name"][:39]
+        print(
+            f"{name:<40} {row['monthly_yield']:>7} {row['yield_1y']:>7} "
+            f"{row['yield_3y']:>7} {row['yield_5y']:>7} {row['sharpe']:>7} "
+            f"{row['mgmt_fee']:>7} {row['net_assets']:>10}"
+        )
+
+    if len(rows) > 20:
+        print(f"\n... and {len(rows) - 20} more funds")
+
+
+if __name__ == "__main__":
+    main()

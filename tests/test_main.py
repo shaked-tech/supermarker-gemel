@@ -91,3 +91,31 @@ def test_scrape_comparison_table():
     )
     assert len(rows) > 100
     assert rows[0]["fund_name"]
+
+
+def test_main_prints_output(capsys):
+    from main import main
+
+    fund_list = [{"id": "1", "name": "Fund A"}, {"id": "2", "name": "Fund B"}]
+    table_rows = [
+        {
+            "fund_id": "1",
+            "fund_name": "Fund A",
+            "monthly_yield": "0.5%",
+            "yield_1y": "5.2%",
+            "yield_3y": "15.1%",
+            "yield_5y": "28.3%",
+            "sharpe": "0.8",
+            "mgmt_fee": "1.2%",
+            "net_assets": "500",
+        }
+    ]
+
+    with patch("main.fetch_fund_list", return_value=fund_list):
+        with patch("main.scrape_comparison_table", return_value=table_rows):
+            main()
+
+    output = capsys.readouterr().out
+    assert "2 funds" in output
+    assert "Fund A" in output
+    assert "5.2%" in output
