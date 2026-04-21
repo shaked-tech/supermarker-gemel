@@ -1,3 +1,6 @@
+import truststore
+truststore.inject_into_ssl()
+
 import requests
 from bs4 import BeautifulSoup
 
