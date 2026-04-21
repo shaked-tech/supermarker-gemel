@@ -1,0 +1,4334 @@
+{
+  "d": [
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "איי.אר.איי ישראל גמל בניהול אישי",
+      "value": "2235"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "איי.אר.איי ישראל השתלמות בניהול אישי",
+      "value": "2236"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות אג\"ח עד 15% מניות",
+      "value": "9802"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סוכנות-תגמולים",
+      "value": "505"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים אג\"ח ממשלת ישראל",
+      "value": "1344"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה השתלמות-אג\"ח ממשלת ישראל",
+      "value": "1408"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול אג\"ח עד 25% מניות",
+      "value": "1035"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופה מרכזית לפיצויים מסלול  ממשלתי",
+      "value": "1413"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל  אג\"ח עד 10% במניות",
+      "value": "8128"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות כללי אג\"ח עד 10% מניות",
+      "value": "8129"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה  השתלמות אג\"ח עד 10% מניות",
+      "value": "1149"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל ישראל",
+      "value": "811"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול אג\"ח עד 15% מניות",
+      "value": "12530"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל משולב סחיר",
+      "value": "14280"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מרכזית לפנסיה תקציבית של עובדי עיריית ת\"א",
+      "value": "1282"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים אג\"ח עד 10% מניות",
+      "value": "1147"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ס.מ אג\"ח ",
+      "value": "1820"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ס.מ מניות ",
+      "value": "1821"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "פיצויים עיריית ת\"א - לבני 50 ומטה",
+      "value": "9956"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "פיצויים עיריית ת\"א -מסלול 60 ומעלה",
+      "value": "9958"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות כללי פאסיבי",
+      "value": "11927"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות מניות מניות ",
+      "value": "11929"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות אג\"ח פאסיבי",
+      "value": "11930"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות מדד מניות ישראל",
+      "value": "11932"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות מדד אג\"ח ישראל",
+      "value": "11933"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות אג\"ח צמוד מדד בינוני",
+      "value": "11935"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות חו\"ל חו\"ל",
+      "value": "11936"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות חו\"ל פאסיבי",
+      "value": "11937"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדד אג\"ח",
+      "value": "11945"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדד מניות",
+      "value": "11946"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדד מניות ישראל",
+      "value": "11947"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדד אג\"ח ישראל",
+      "value": "11948"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון אג\"ח צמוד מדד בינוני",
+      "value": "11950"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עריית חיפה עד 50",
+      "value": "7218"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עריית חיפה 60 ומעלה",
+      "value": "7220"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה מדד אג\"ח ישראל",
+      "value": "7894"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה מניות מניות ",
+      "value": "7898"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה אג\"ח משולב במניות - פאסיבי",
+      "value": "7899"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה שיקלי כספית",
+      "value": "7901"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה אג\"ח משולב מניות",
+      "value": "7902"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון משולב סחיר",
+      "value": "14416"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון עוקב מדדים גמיש",
+      "value": "14417"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הילה עוקב מדדים גמיש",
+      "value": "14397"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הילה משולב סחיר",
+      "value": "14398"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רשף משולב סחיר",
+      "value": "14400"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רשף עוקב מדדים גמיש",
+      "value": "14401"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה מדד מניות",
+      "value": "7892"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה מדד אג\"ח",
+      "value": "7893"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה מדד ללא מניות",
+      "value": "7895"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה מדד חו\"ל",
+      "value": "7896"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה אג\"ח ללא מניות",
+      "value": "7897"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל להשקעה כללי כללי",
+      "value": "7900"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11343"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל חסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11344"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל חסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11345"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות כללי",
+      "value": "11926"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות אג\"ח אג\"ח",
+      "value": "11928"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות מניות פאסיבי",
+      "value": "11931"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות מדד חו\"ל",
+      "value": "11934"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון אג\"ח אג\"ח",
+      "value": "11942"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מניות מניות ",
+      "value": "11943"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון חו\"ל חו\"ל",
+      "value": "11944"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדד חו\"ל",
+      "value": "11949"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדרגות עד 50",
+      "value": "11979"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדרגות 50-60",
+      "value": "11980"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל קופת גמל לחסכון מדרגות 60 ומעלה",
+      "value": "11981"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים אג\"ח ממשלות",
+      "value": "15343"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופה מרכזית לפיצויים מסלול כללי",
+      "value": "118"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים יותר מסלול ד",
+      "value": "119"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הילה עד 50",
+      "value": "9796"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הילה 50-60",
+      "value": "9797"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הילה 60 ומעלה",
+      "value": "9798"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רשף עד 50",
+      "value": "9799"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רשף 50-60",
+      "value": "9800"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רשף 60 ומעלה",
+      "value": "9801"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת התגמולים של עובדי בנק לאומי",
+      "value": "229"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "בל\"ד",
+      "value": "233"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תגמולים האוניברסיטה  מניות ",
+      "value": "9818"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים אמיר כללי",
+      "value": "260"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מישור",
+      "value": "282"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים וגננות - מסלול כללי",
+      "value": "284"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים תיכוניים - מסלול כללי",
+      "value": "285"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות מסלול כללי",
+      "value": "286"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות לאקדמאים במדעי החברה והרוח מסלול כללי",
+      "value": "288"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים וטכנאים - מסלול כללי",
+      "value": "290"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות משפטנים",
+      "value": "292"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ס.מ",
+      "value": "293"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות שופטים",
+      "value": "294"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ה.ר",
+      "value": "295"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מינהל-השתלמות - כללי",
+      "value": "299"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "שיבולת-תגמולים",
+      "value": "372"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ל.ע מסלול כללי",
+      "value": "378"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עובדי מדינה - כללי",
+      "value": "382"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רעות-כללי",
+      "value": "392"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות עוצ\"מ",
+      "value": "394"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רום  קרן השתלמות לעובדי רשויות מקומיות - קלאסי כללי",
+      "value": "408"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אחים ואחיות - מסלול כללי",
+      "value": "418"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות רופאים כללי",
+      "value": "419"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "פ.ר.ח - כללי",
+      "value": "420"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות עובדי חברת חשמל",
+      "value": "423"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע כללי",
+      "value": "438"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים על יסודי",
+      "value": "482"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים וגננות - מסלול כללי",
+      "value": "484"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים תיכוניים - מסלול כללי",
+      "value": "485"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "חקלאים-אחרות",
+      "value": "507"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מקפת-אחרות",
+      "value": "513"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "בנין-אחרות",
+      "value": "523"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מבטחים-אחרות",
+      "value": "526"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "שיבולת - השתלמות",
+      "value": "580"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מבטחים מרכזית לפיצויים",
+      "value": "827"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות כללי",
+      "value": "828"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים יותר מסלול א",
+      "value": "530"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים יותר מסלול ב",
+      "value": "531"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים יותר מסלול ג",
+      "value": "532"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים אמיר מדד ידוע",
+      "value": "533"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים אמיר מדד בגין",
+      "value": "536"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל אג\"ח",
+      "value": "813"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל מניות",
+      "value": "814"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל שקלי",
+      "value": "815"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל מניות בחו\"ל",
+      "value": "817"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל  חו\"ל",
+      "value": "818"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות כללי ",
+      "value": "962"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות מניות",
+      "value": "963"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אישית לפיצויים-אוניברסיטה עברית",
+      "value": "969"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות אג\"ח",
+      "value": "972"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות אג\"ח ממשלת ישראל",
+      "value": "973"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול מניות",
+      "value": "1036"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול אג\"ח",
+      "value": "1037"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול אג\"ח עד 25% מניות",
+      "value": "1038"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות מרכזית לפיצויים",
+      "value": "1039"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה השתלמות שקלי לטווח קצר",
+      "value": "1114"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מרכזית לפיצויים כללי",
+      "value": "1144"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מרכזית לפיצויים עד 10% מניות",
+      "value": "1145"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מבטחים חופשה חגים והבראה",
+      "value": "1154"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול כללי",
+      "value": "1162"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות של עובדי האוניברסיטה העברית",
+      "value": "1182"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "לאומי קופה מרכזית לפיצויים",
+      "value": "1192"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה השתלמות-מניות",
+      "value": "1256"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רום רביד אג\"ח ללא מניות",
+      "value": "1257"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רום ספיר מניות",
+      "value": "1258"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מינהל - השתלמות - מניות",
+      "value": "1262"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחוג מסלול כללי",
+      "value": "556"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים משתתפת בפנסיה תקציבית",
+      "value": "1280"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור מנורה מבטחים מניות",
+      "value": "1294"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רעות - אג\"ח ללא מניות",
+      "value": "1316"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רעות מניות ",
+      "value": "1317"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים וטכנאים - מסלול מניות",
+      "value": "1318"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול אג\"ח",
+      "value": "1319"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים שקלי טווח קצר",
+      "value": "1343"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים משתתפת בפנסיה תקציבית ללא מניות",
+      "value": "1359"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול אג\"ח ממשלת ישראל",
+      "value": "1360"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול אג\"ח ממשלת ישראל",
+      "value": "1361"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים מסלול מניות",
+      "value": "1364"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים וטכנאים מסלול אג\"ח",
+      "value": "1384"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מינהל - השתלמות - אג\"ח",
+      "value": "1385"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רעות שיקלי",
+      "value": "1430"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ל.ע מסלול אג\"ח עד 25% מניות",
+      "value": "1433"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת גמל עמ\"י מסלול ללא מניות",
+      "value": "1434"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עוצ\"מ - מסלול אג\"ח ממשלות",
+      "value": "1438"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחר גמל אג\"ח ממשלת ישראל",
+      "value": "1441"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות מסלול אג\"ח",
+      "value": "1445"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות מסלול מניות",
+      "value": "1446"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות לאקדמאים במדעי החברה והרוח מסלול אג\"ח",
+      "value": "1451"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות לאקדמאים במדעי החברה והרוח מסלול מניות",
+      "value": "1452"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות משפטנים מנייתי",
+      "value": "1454"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות משפטנים ללא מניות",
+      "value": "1455"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אחים ואחיות - מסלול ללא מניות",
+      "value": "1456"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "פ.ר.ח - אג\"ח ללא מניות",
+      "value": "1471"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות רופאים אג\"ח ממשלת ישראל",
+      "value": "1472"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אל על - אג\"ח",
+      "value": "1476"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עיריית תל אביב תגמולים מסלול מניות",
+      "value": "1477"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מרכזית לפיצויים ללא מניות",
+      "value": "1374"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עובדי המדינה - אג\"ח ממשלת ישראל",
+      "value": "1404"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עיריית ת\"א תגמולים מסלול אג\"ח.",
+      "value": "1405"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות-מניות חו\"ל",
+      "value": "1409"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע מסלול אג\"ח ללא מניות",
+      "value": "1410"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע מניות",
+      "value": "1411"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל אג\"ח ממשלת ישראל",
+      "value": "1412"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס גמל בניהול אישי",
+      "value": "1514"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "סלייס השתלמות בניהול אישי",
+      "value": "1515"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחר גמל מניות",
+      "value": "1522"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אל על - מניות",
+      "value": "1526"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גלובל נט גמל IRA ",
+      "value": "1541"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גלובל נט השתלמות IRA",
+      "value": "1542"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים וגננות - מסלול הלכה",
+      "value": "2035"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים וגננות - מסלול אג\"ח",
+      "value": "2036"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים תיכוניים - מסלול הלכה",
+      "value": "2037"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים תיכוניים - מסלול אג\"ח",
+      "value": "2038"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים וגננות - מסלול הלכה",
+      "value": "2039"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים וגננות - מסלול אג\"ח",
+      "value": "2040"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים תיכוניים - מסלול הלכה",
+      "value": "2041"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים תיכוניים - מסלול אג\"ח",
+      "value": "2042"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות שקלי טווח קצר",
+      "value": "1535"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחוג  מסלול לבני 50 ומטה",
+      "value": "7205"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחוג  מסלול לבני 50 עד 60",
+      "value": "7206"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחוג מסלול לבני 60 ומעלה",
+      "value": "7207"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קו הבריאות לבני 50 ומטה",
+      "value": "7209"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קו הבריאות לבני 50-60",
+      "value": "7210"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קו הבריאות לבני 60 ומעלה",
+      "value": "7211"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עריית חיפה 50-60",
+      "value": "7219"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עו\"ס גמל לבני 50 ומטה",
+      "value": "7221"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עו\"ס גמל לבני 50 עד 60",
+      "value": "7222"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עו\"ס גמל לבני 60 ומעלה",
+      "value": "7223"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תגמולים האוניברסיטה העברית עד 50",
+      "value": "7228"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תגמולים האוניברסיטה העברית 60 ומעלה",
+      "value": "7229"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה כללי ",
+      "value": "7834"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה מניות ",
+      "value": "7836"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה אג\"ח ",
+      "value": "7837"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה שיקלי טווח קצר",
+      "value": "7839"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה חו\"ל ",
+      "value": "7842"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה פאסיבי כללי",
+      "value": "7843"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלנית גמל לבני 60 ומעלה",
+      "value": "7240"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גל גמל לבני 50 ומטה",
+      "value": "7242"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גל גמל לבני 50 עד 60",
+      "value": "7243"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גל גמל לבני 60 ומעלה",
+      "value": "7244"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלנית גמל לבני 50 עד 60",
+      "value": "7245"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלנית גמל לבני 50 ומטה",
+      "value": "7246"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עובדי מדינה - משולב-אג\"ח עד 15 אחוז מניות",
+      "value": "7635"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה אג\"ח עד 20% במניות",
+      "value": "7986"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גלובל נט גמל בניהול אישי",
+      "value": "2098"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גלובל נט השתלמות בניהול אישי",
+      "value": "2100"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות מרכזית לפיצויים כללי ב'",
+      "value": "8056"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מסלול - אג\"ח",
+      "value": "8339"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מסלול מישור אג\"ח ",
+      "value": "8382"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורים על יסודי מסלול הלכה",
+      "value": "8394"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מישור מסלול הלכה",
+      "value": "8395"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ כללי ",
+      "value": "8675"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ אג\"ח",
+      "value": "8678"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות אג\"ח עד 20% במניות",
+      "value": "8679"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ פאסיבי מניות",
+      "value": "8683"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ פאסיבי - אג\"ח עד 25% במניות",
+      "value": "8684"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ שיקלי טווח קצר",
+      "value": "8693"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול מניות",
+      "value": "8563"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ מסלול הלכה",
+      "value": "8716"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות חו\"ל",
+      "value": "8779"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רעות אג\"ח עד 10% במניות",
+      "value": "8891"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עובדי מדינה - מניות",
+      "value": "9479"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תעשיה אוירית מסלול לבני 60 ומעלה",
+      "value": "9625"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה השתלמות אג\"ח עד 20% מניות",
+      "value": "9662"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל - מסלול לבני 50 ומטה",
+      "value": "9730"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל מסלול לבני 50-60",
+      "value": "9731"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל מסלול לבני 60  ומעלה",
+      "value": "9732"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אל על עד 50",
+      "value": "9755"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אל על 60 ומעלה",
+      "value": "9756"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עוצ\"מ - מסלול לבני 50 ומטה",
+      "value": "9783"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עוצ\"מ - מסלול לבני 50 עד 60",
+      "value": "9784"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עוצ\"מ - מסלול לבני 60 ומעלה",
+      "value": "9785"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור  מנורה מבטחים עד 50",
+      "value": "9789"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור  מנורה מבטחים 50-60",
+      "value": "9790"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור  מנורה מבטחים 60 ומעלה",
+      "value": "9791"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים 50-60",
+      "value": "9792"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים עד 50",
+      "value": "9793"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים 60 ומעלה",
+      "value": "9794"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים הלכה",
+      "value": "9795"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות אג\"ח עד 25% מניות",
+      "value": "9803"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תגמולים האוניברסיטה  50-60",
+      "value": "9817"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תעשיה אוירית לבני 50 עד 60",
+      "value": "9892"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תעשיה אוירית מסלול לבני 50 ומטה",
+      "value": "9893"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ארם 50-60",
+      "value": "9920"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ארם 60 ומעלה",
+      "value": "9921"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ארם עד 50",
+      "value": "9922"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אל על 50-60",
+      "value": "9930"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחר גמל לבני 50 ומטה",
+      "value": "9935"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחר גמל לבני 50 עד 60",
+      "value": "9936"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחר גמל לבני 60 ומעלה",
+      "value": "9937"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת גמל עמ\"י מסלול לבני 50 ומטה",
+      "value": "9938"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול לבני 50 ומטה ",
+      "value": "9939"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול לבני 50 עד 60",
+      "value": "9940"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול לבני 60 ומעלה",
+      "value": "9941"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת גמל עמ\"י  60 ומעלה",
+      "value": "9942"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת גמל עמ\"י  50-60",
+      "value": "9943"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים גמל - מסלול עד 50",
+      "value": "9953"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים גמל - מסלול 50-60",
+      "value": "9954"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים גמל - 60 ומעלה",
+      "value": "9955"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "פיצויים עיריית ת\"א - מסלול לבני 50-60",
+      "value": "9957"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עירית ת\"א תגמולים מסלול לבני 50 ומטה.",
+      "value": "9962"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עירית ת\"א תגמולים מסלול לבני 50-60",
+      "value": "9963"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עירית ת\"א תגמולים מסלול לבני 60 ומעלה",
+      "value": "9964"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון לילד - הלכה",
+      "value": "11320"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11321"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11322"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11323"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11365"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11366"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט חיסכון לילד- חוסכים המעדיפים סיכון מוגבר",
+      "value": "11367"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול כללי ",
+      "value": "11390"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול אג\"ח עד 10% מניות",
+      "value": "11391"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול אג\"ח עד 20% מניות",
+      "value": "11392"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול אג\"ח ממשלות",
+      "value": "11393"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול מניות ",
+      "value": "11394"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות פאסיבי כללי",
+      "value": "11408"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות פאסיבי אג\"ח עד 15% במניות",
+      "value": "11409"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עובדי המדינה הלכתי הלכה יהודית",
+      "value": "11414"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות רופאים מניות ",
+      "value": "12435"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת גמל עמ\"י  מניות מניות ",
+      "value": "12468"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רום  מסלול הלכה",
+      "value": "13231"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע - מחקה מדד s&amp;p500",
+      "value": "13649"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גמל להשקעה האוניברסיטה העברית  מניות מניות ",
+      "value": "13680"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחוג חיסכון פלוס כללי",
+      "value": "13711"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות מחקה מדד S&amp;P500",
+      "value": "13853"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט קופת גמל להשקעה מחקה מדד S&amp;P500",
+      "value": "13854"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל מחקה מדד S&amp;P500",
+      "value": "13855"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות הלכה",
+      "value": "13869"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות מחקה מדד S&amp;P500",
+      "value": "13873"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ מחקה מדד S&amp;P500",
+      "value": "13874"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים מחקה מדד S&amp;P500",
+      "value": "13946"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים קופה להשקעה כללי",
+      "value": "14027"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים להשקעה מניות",
+      "value": "14028"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים להשקעה אג\"ח",
+      "value": "14029"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עמ\"י- קופת גמל להשקעה  כללי כללי",
+      "value": "14077"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עמ\"י- קופת גמל להשקעה  אג\"ח משולב מניות",
+      "value": "14078"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עמ\"י- קופת גמל להשקעה  מניות מניות ",
+      "value": "14079"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גל להשקעה כללי כללי",
+      "value": "14118"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גל להשקעה מניות מניות ",
+      "value": "14119"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מינהל-השתלמות - כללי הלכתי הלכה",
+      "value": "14156"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ מדדי מניות חו\"ל - פאסיבי",
+      "value": "13353"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים חסכון טופ חו\"ל",
+      "value": "13354"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים חו\"ל",
+      "value": "13355"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים מדדי מניות חו\"ל - פאסיבי",
+      "value": "13356"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות חו\"ל",
+      "value": "13357"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "שיבולת-תגמולים מניות מניות ",
+      "value": "13188"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים אחר משולב סחיר",
+      "value": "14271"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים עוקב מדדים גמיש",
+      "value": "14272"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע - קיימות",
+      "value": "14274"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל עוקב מדדים - גמיש",
+      "value": "14279"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול משולב סחיר",
+      "value": "14292"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול עוקב מדדים גמיש",
+      "value": "14293"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים קיימות",
+      "value": "14351"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור  מנורה מבטחים משולב סחיר",
+      "value": "14403"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור מנורה מבטחים עוקב מדדים גמיש",
+      "value": "14404"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות מדדי מניות",
+      "value": "14418"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופה להשקעה האוניברסיטה העברית  כללי כללי",
+      "value": "12905"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול פאסיבי - כללי",
+      "value": "14657"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול פאסיבי - כללי",
+      "value": "14658"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השקעה רופאים עוקב מדד 500 S&amp;P",
+      "value": "15203"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות רופאים עוקב מדד S&amp;P 500",
+      "value": "15204"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רעות עוקב מדד S&amp;P 500",
+      "value": "14848"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות מסלול עוקב מדד s&amp;p 500",
+      "value": "14849"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות מדדי מניות",
+      "value": "14676"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים גמל להשקעה כללי פאסיבי",
+      "value": "14678"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים מדדי אג\"ח",
+      "value": "14679"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "השתלמות  IRA",
+      "value": "14936"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גמל  IRA",
+      "value": "14938"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע - כספי (שקלי)",
+      "value": "15304"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע - מניות סחיר",
+      "value": "15305"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע -משולב סחיר",
+      "value": "15306"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע - עוקב מדדים - גמיש",
+      "value": "15307"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן החיסכון לצבא הקבע -עוקב מדדי מניות",
+      "value": "15308"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל להשקעה עוקב מדדי מניות",
+      "value": "15309"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט גמל עוקב מדדי מניות",
+      "value": "15310"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות עוקב מדדים - גמיש",
+      "value": "15311"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אנליסט השתלמות עוקב מדדי מניות",
+      "value": "15312"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "יחד רופאים כללי כללי",
+      "value": "14948"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "יחד רופאים מניות מניות ",
+      "value": "14949"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות של עובדי האוניברסיטה העברית מניות מניות ",
+      "value": "14769"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות לאקדמאים במדעי החברה והרוח מסלול כללי עוקבי מדדים עוקב מדד s&amp;p 500",
+      "value": "15046"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה גמל IRA IRA",
+      "value": "15367"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאיםהשתלמות -  מסלול s&amp;p 500",
+      "value": "15370"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "רום עוקב מדד s&amp;p 500",
+      "value": "15371"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עירית ת\"א תגמולים עתיד עוקבי מדדים עוקב מדד s&amp;p 500",
+      "value": "15372"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים גמל - מניות",
+      "value": "15374"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הנדסאים להשקעה - מסלול s&amp;p 500",
+      "value": "15375"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלנית גמל עוקב מדדי מניות",
+      "value": "15376"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "גל גמל עוקב מדדי מניות",
+      "value": "15377"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מינהל-השתלמות עוקב מדד s&amp;p 500",
+      "value": "15378"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אגודה שיתופית של עובדי התעשייה האוירית לניהול קופות גמל בע\"מ כספי (שקלי)",
+      "value": "15383"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קופת גמל עמ\"י עוקב מדד s&amp;p 500",
+      "value": "15391"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עמ\"י גמל להשקעה עוקב מדד s&amp;p 500",
+      "value": "15394"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל מסלול עוקב מדד s&amp;p 500",
+      "value": "15419"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול עוקב מדד s&amp;p 500",
+      "value": "15420"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור  מנורה מבטחים מדד s&amp;p 500",
+      "value": "15421"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחוג חיסכון פלוס מניות",
+      "value": "15444"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "עובדי המדינה עוקבי מדדים עוקב מדד s&amp;p 500",
+      "value": "15404"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "תגמולים האוניברסיטה העברית s&amp;p 500",
+      "value": "15416"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אגודה שיתופית של עובדי התעשייה האוירית לניהול קופות גמל בע\"מ עוקבי מדדים עוקב מדד s&amp;p 500",
+      "value": "15417"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים גמל להשקעה משולב סחיר",
+      "value": "15465"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים השתלמות משולב סחיר",
+      "value": "15466"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ק.ל.ע עוקב מדד s&amp;p 500",
+      "value": "15482"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות עובדי חברת חשמל מניות",
+      "value": "15542"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות לאקדמאים במדעי החברה והרוח עוקב מדדים - גמיש",
+      "value": "15694"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קרן השתלמות ממסלול מניות סחיר",
+      "value": "15714"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "ילין לפידות קופת גמל להשקעה מסלול מניות סחיר",
+      "value": "15715"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים גמל להשקעה מסלול מניות",
+      "value": "15724"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מנורה מבטחים תגמולים מניות סחיר",
+      "value": "15725"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות מניות סחיר",
+      "value": "15738"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אומגה קרן השתלמות עוקב מדד s&amp;p 500",
+      "value": "15739"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מחר גמל עוקבי מדדים עוקב מדד s&amp;p 500",
+      "value": "15073"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר פאסיבי מדדי מניות",
+      "value": "15093"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל מניות סחיר",
+      "value": "15540"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס משולב סחיר",
+      "value": "15541"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה משולב סחיר",
+      "value": "15418"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות משולב סחיר",
+      "value": "15448"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות מניות סחיר",
+      "value": "15449"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות עוקב מדדי אג\"ח",
+      "value": "15450"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים הלכה",
+      "value": "15452"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים מניות סחיר",
+      "value": "15453"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים עוקב מדדי אג\"ח",
+      "value": "15454"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה משולב סחיר",
+      "value": "15455"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה מניות סחיר",
+      "value": "15456"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה עוקב מדדי אג\"ח",
+      "value": "15457"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות משולב סחיר",
+      "value": "15458"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל עוקב מדדי מניות",
+      "value": "15423"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות מניות סחיר",
+      "value": "15424"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות אג\"ח סחיר",
+      "value": "15425"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות משולב סחיר",
+      "value": "15426"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד מניות סחיר",
+      "value": "15427"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד אג\"ח סחיר",
+      "value": "15428"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד משולב סחיר",
+      "value": "15429"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר מניות סחיר",
+      "value": "15430"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר אג\"ח סחיר",
+      "value": "15431"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל הלכה",
+      "value": "15396"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים פאסיבי - מדדי מניות",
+      "value": "15055"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות פאסיבי מדדי מניות ",
+      "value": "14790"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד פאסיבי  מדדי מניות",
+      "value": "14791"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות פאסיבי- מדדי מניות",
+      "value": "15007"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות כללי פאסיבי",
+      "value": "15028"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה פאסיבי מדדי מניות",
+      "value": "15040"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס עוקב מדדים גמיש",
+      "value": "15315"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות אשראי ואג\"ח עם מניות (עד 25% מניות)",
+      "value": "15340"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה  עוקב מדדים - גמיש",
+      "value": "15341"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל אג\"ח סחיר",
+      "value": "15344"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל מניות סחיר",
+      "value": "15345"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל קיימות",
+      "value": "15346"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה אג\"ח סחיר",
+      "value": "15347"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה סחיר - אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15348"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה משולב סחיר",
+      "value": "15349"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מניות סחיר",
+      "value": "15350"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה עוקב מדדי אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15351"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות מניות סחיר",
+      "value": "15352"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות אג\"ח סחיר",
+      "value": "15353"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות סחיר - אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15354"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות משולב סחיר",
+      "value": "15355"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות עוקב מדדי מניות",
+      "value": "15356"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות עוקב מדדי אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15357"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות קיימות",
+      "value": "15358"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה מסלול פאסיבי - מדד מניות",
+      "value": "14943"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה מסלול אג\"ח",
+      "value": "14944"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות מסלול פאסיבי - מדדי מניות",
+      "value": "14945"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות כללי פאסיבי",
+      "value": "14680"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד כללי פאסיבי",
+      "value": "14681"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מסלול כספי",
+      "value": "14716"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל מחקה מדד S&amp;P 500",
+      "value": "14858"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות מחקה מדד S&amp;P 500",
+      "value": "14862"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות פאסיבי- מדדי מניות",
+      "value": "14863"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס פאסיבי- מדדי מניות ",
+      "value": "14864"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס מחקה מדד S&amp;P 500",
+      "value": "14865"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל עוקב מדד s&amp;p 500",
+      "value": "14919"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות עוקב מדד s&amp;p 500",
+      "value": "14920"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות עוקב מדדי מניות",
+      "value": "14921"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות הלכה",
+      "value": "14922"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה עוקב מדד s&amp;p 500",
+      "value": "14923"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה עוקב מדדי מניות",
+      "value": "14924"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל אג\"ח סחיר",
+      "value": "15208"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מניות סחיר",
+      "value": "15209"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל עוקב מדדי מניות",
+      "value": "15210"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות משולב סחיר",
+      "value": "15211"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות אג\"ח סחיר",
+      "value": "15212"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה משולב סחיר",
+      "value": "15214"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה אג\"ח סחיר",
+      "value": "15215"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות מניות סחיר",
+      "value": "15232"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה מניות סחיר",
+      "value": "15233"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל עוקב מדדים - גמיש",
+      "value": "15234"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות משולב סחיר",
+      "value": "15235"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות אג\"ח סחיר",
+      "value": "15236"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות אג\"ח סחיר",
+      "value": "15237"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות מניות סחיר",
+      "value": "15238"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות עוקב מדדים גמיש",
+      "value": "15239"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות עוקב מדדים אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15240"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות עוקב מדדי מניות",
+      "value": "15241"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות עוקב מדדי אג\"ח",
+      "value": "15242"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מתמחים באפיקי השקעה סחירים מניות סחיר",
+      "value": "15247"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים אג\"ח סחיר",
+      "value": "15248"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים ע עוקב מדדי מניות",
+      "value": "15249"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים עוקב מדדי אג\"ח",
+      "value": "15250"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - משולב סחיר",
+      "value": "15253"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - אג\"ח עם מניות (עד 25% מניות) סחיר",
+      "value": "15254"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - אג\"ח סחיר",
+      "value": "15255"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - מניות סחיר",
+      "value": "15256"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - עוקב מדדים גמיש",
+      "value": "15257"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - עוקב מדדים אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15258"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - עוקב מדדי מניות",
+      "value": "15259"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה - עוקב מדדי אג\"ח",
+      "value": "15260"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה אשראי ואג\"ח",
+      "value": "15283"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה עוקב מדדים - גמיש",
+      "value": "15284"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה עוקב מדדי אג\"ח",
+      "value": "15285"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה מניות סחיר",
+      "value": "15286"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה אג\"ח סחיר",
+      "value": "15287"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה משולב סחיר",
+      "value": "15288"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה מסלול סחיר- אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15289"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה עוקב מדדים- אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15290"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל קיימות ",
+      "value": "15291"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל- עוקב מדדי אג\"ח ",
+      "value": "15292"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל- עוקב מדדי מניות",
+      "value": "15293"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל- אג\"ח סחיר",
+      "value": "15294"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל- מניות סחיר",
+      "value": "15295"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות קיימות ",
+      "value": "15296"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות עוקב מדדים - גמיש",
+      "value": "15297"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות עוקב מדדי אג\"ח",
+      "value": "15298"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות עוקב מדדים- אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15299"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות עוקב מדדי מניות",
+      "value": "15300"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות אג\"ח סחיר",
+      "value": "15301"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מניות סחיר",
+      "value": "15302"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מסלול סחיר- אג\"ח עם מניות (עד 25% מניות)",
+      "value": "15303"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות עוקב מדד S&amp;P500",
+      "value": "14668"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה אג\"ח עד 25% במניות",
+      "value": "12955"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות אג\"ח עד 25% במניות",
+      "value": "12956"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - אג\"ח",
+      "value": "14481"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל להשקעה אג\"ח ",
+      "value": "14482"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות אג\"ח ",
+      "value": "14483"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל משולב סחיר",
+      "value": "14353"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל עוקב מדדים- גמיש",
+      "value": "14354"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - עוקב מדדים גמיש",
+      "value": "14394"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל אג\"ח אחר משולב סחיר",
+      "value": "14331"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל אג\"ח מדד עוקב מדדים גמיש",
+      "value": "14332"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - משולב סחיר",
+      "value": "14342"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מסלול משולב סחיר",
+      "value": "14281"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה שיקלי טווח קצר",
+      "value": "13209"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה פאסיבי כללי ",
+      "value": "13228"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות  כללי",
+      "value": "13229"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה מחקה מדד s&amp;p 500",
+      "value": "13414"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל - מחקה מדד s&amp;p 500",
+      "value": "13501"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות - מחקה מדד s&amp;p 500",
+      "value": "13502"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה מחקה מדד s&amp;p500",
+      "value": "13563"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים מחקה מדד s&amp;p500",
+      "value": "13565"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל - עוקב מדדים גמיש",
+      "value": "14201"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל- משולב סחיר",
+      "value": "14202"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה קיימות",
+      "value": "14206"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים עוקב מדדים - גמיש",
+      "value": "14228"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים משולב סחיר",
+      "value": "14229"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לעמיתי חבר משולב סחיר",
+      "value": "14234"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לעמיתי חבר עוקב מדדים גמיש",
+      "value": "14235"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר משולב סחיר",
+      "value": "14236"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר עוקב מדדים גמיש",
+      "value": "14237"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל משולב סחיר",
+      "value": "14264"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל עוקב מדדים גמיש",
+      "value": "14265"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה קיימות",
+      "value": "14270"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות מחקה מדד S&amp;P500",
+      "value": "13245"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל מחקה מדד S&amp;P500",
+      "value": "13246"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה מחקה מדד S&amp;P500",
+      "value": "13250"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה שיקלי טווח קצר",
+      "value": "13254"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מחקה מדד S&amp;P 500",
+      "value": "13259"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מחקה מדד s&amp;p500",
+      "value": "13263"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות מחקה מדד s&amp;p500",
+      "value": "13264"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות מחקה מדד s&amp;p 500",
+      "value": "13342"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר מחקה מדד s&amp;p 500",
+      "value": "13343"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד מחקה מדד s&amp;p 500",
+      "value": "13344"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מניות ",
+      "value": "12531"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מדרגות עד 50",
+      "value": "12532"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מדרגות 50-60",
+      "value": "12533"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מדרגות 60 ומעלה",
+      "value": "12534"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות כללי ",
+      "value": "12535"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות מניות ",
+      "value": "12536"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופות גמל להשקעה מניות ",
+      "value": "12537"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופות גמל להשקעה כללי ",
+      "value": "12538"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה הלכה",
+      "value": "12540"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות אג\"ח עד 15% מניות ",
+      "value": "12599"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי חיסכון לילד - הלכה",
+      "value": "11914"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות אג\"ח עד 25% מניות",
+      "value": "11957"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות הלכה",
+      "value": "12256"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס הלכה",
+      "value": "12257"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה מניות ",
+      "value": "11407"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי  חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11372"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי חיסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11373"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11374"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11375"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11376"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל חיסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11377"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11385"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11386"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש חיסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11387"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש חיסכון לילד - הלכה ",
+      "value": "11388"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11325"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11326"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11327"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון לילד - הלכה ",
+      "value": "11328"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס חיסכון לילד - הלכה ",
+      "value": "11335"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס חיסכון לילד- שריעה",
+      "value": "11352"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס חיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "11310"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס חיסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "11311"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "11312"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לבני 50 ומטה",
+      "value": "9950"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לבני 50 עד 60 ",
+      "value": "9951"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לבני 60 ומעלה",
+      "value": "9952"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל  חסכון לילד - הלכה",
+      "value": "9895"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל חסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "9896"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל  חסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "9897"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל  חסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "9898"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל שיקלי טווח קצר",
+      "value": "9906"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל לבני 50 ומטה",
+      "value": "9916"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לעמיתי חבר עד 50",
+      "value": "9844"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לעמיתי חבר לבני 50-60",
+      "value": "9845"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל לעמיתי חבר לבני 60 ומעלה",
+      "value": "9846"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים מסלול לבני 50 ומטה",
+      "value": "9779"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים מסלול לבני 50 עד 60",
+      "value": "9780"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים מסלול לבני 60 ומעלה",
+      "value": "9781"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול לגילאי 50 עד 60\n",
+      "value": "9742"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול לגילאי  50 ומטה\n",
+      "value": "9744"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול לגילאי 60 ומעלה\n",
+      "value": "9745"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה כללי ",
+      "value": "9638"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל להשקעה אג\"ח עד 15% מניות",
+      "value": "9639"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר עד 50",
+      "value": "9651"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר 50-60",
+      "value": "9652"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר 60 ומעלה",
+      "value": "9653"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש להשתתפות בפנסיה תקציבית כללי ",
+      "value": "9491"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות הלכה",
+      "value": "9528"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מסלול לבני 50 עד 60 ",
+      "value": "9529"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל חסכון לילד - הלכה",
+      "value": "9555"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור חיסכון לילד - הלכה",
+      "value": "9113"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור חיסכון לילד - שריעה",
+      "value": "9303"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור חיסכון לילד - חוסכים המעדיפים סיכון בינוני",
+      "value": "9414"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מסלולית לפיצויים רבת מסלולים",
+      "value": "9418"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור חיסכון לילד - חוסכים המעדיפים סיכון מוגבר",
+      "value": "9420"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מורחיסכון לילד - חוסכים המעדיפים סיכון מועט",
+      "value": "9421"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות -מניות S&amp;P500",
+      "value": "9451"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - מניות מדד S&amp;P500",
+      "value": "9452"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים שקלי קצר",
+      "value": "9475"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות אג\"ח עד 25% במניות",
+      "value": "8885"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים בניהול אישי IRA",
+      "value": "8888"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות בניהול אישי IRA",
+      "value": "8890"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים מחקה מדדים",
+      "value": "8765"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים מחקה מדדי אג\"ח",
+      "value": "8766"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות פאסיבי - כללי",
+      "value": "8629"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - מסלול מזומנים ושווי מזומנים",
+      "value": "8699"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות -מסלול מזומנים ושווי מזומנים",
+      "value": "8705"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה אג\"ח עד 20% מניות",
+      "value": "8521"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה מניות ",
+      "value": "8522"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה הלכה",
+      "value": "8523"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה כללי",
+      "value": "8211"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות לחוסכים מוטי סיכון",
+      "value": "2254"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד כללי",
+      "value": "7988"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד אג\"ח",
+      "value": "7989"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד מניות ",
+      "value": "7991"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד אג\"ח עד 15% מניות ",
+      "value": "7992"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד שיקלי טווח קצר",
+      "value": "7993"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד הלכה ",
+      "value": "7994"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה שריעה",
+      "value": "8004"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים אג\"ח עד 10% מניות",
+      "value": "8012"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס כללי",
+      "value": "7798"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס מניות ",
+      "value": "7799"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס אג\"ח עד 15% במניות",
+      "value": "7800"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס אג\"ח ללא מניות",
+      "value": "7801"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם חיסכון פלוס כספי",
+      "value": "7802"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות פאסיבי כללי",
+      "value": "7256"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול מניות ",
+      "value": "7860"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול שיקלי טווח קצר",
+      "value": "7861"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול אג\"ח ",
+      "value": "7862"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול הלכה",
+      "value": "7863"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול פאסיבי - מדדי מניות",
+      "value": "7867"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה אג\"ח ללא מניות",
+      "value": "7905"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה אג\"ח עד 15% מניות",
+      "value": "7906"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה מניות פאסיבי",
+      "value": "7907"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה כללי ",
+      "value": "7908"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה כללי פאסיבי",
+      "value": "7909"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה שיקלי טווח קצר",
+      "value": "7931"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה אג\"ח ממשלתי ישראלי",
+      "value": "7932"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה מניות ",
+      "value": "7934"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה אג\"ח עד 10% מניות",
+      "value": "7935"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה כללי",
+      "value": "7936"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה הלכתי",
+      "value": "7937"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מסלול מחקה מדד S&amp;P500",
+      "value": "7958"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מסלול כספי",
+      "value": "7963"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל להשקעה מניות ",
+      "value": "7975"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול כללי ",
+      "value": "7978"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלול פאסיבי - כללי",
+      "value": "7979"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה מסלו אג\"ח עד 20% במניות",
+      "value": "7980"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל מסלול לבני 50 ומטה",
+      "value": "7231"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל מסלול לבני 50 עד 60",
+      "value": "7232"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל מסלול לבני 60 ומעלה",
+      "value": "7233"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל לבני 50 ומטה",
+      "value": "7215"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל  מניות בחו\"ל",
+      "value": "1536"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות מניות בחו\"ל",
+      "value": "1537"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי פיצויים רבת מסלולים",
+      "value": "1539"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות  הלכה",
+      "value": "2048"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל שריעה",
+      "value": "2049"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות שריעה",
+      "value": "2058"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל פאסיבי מדדי מניות ",
+      "value": "1689"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל פאסיבי מדדי אג\"ח עד 25% במדדי מניות ",
+      "value": "1692"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם לפנסיה תקציבית מסלול כללי",
+      "value": "1912"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם פיצויים כספי",
+      "value": "2008"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל הלכה",
+      "value": "2017"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל בניהול אישי",
+      "value": "2023"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות בניהול אישי",
+      "value": "2024"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים שקלי",
+      "value": "1528"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר מסלול הלכתי (הוד)",
+      "value": "1533"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות הלכה",
+      "value": "1534"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מסלול כהלכה",
+      "value": "1523"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול כהלכה ",
+      "value": "1524"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם פיצויים אג\"ח ללא מניות",
+      "value": "1417"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל מניות",
+      "value": "1375"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל אג\"ח ללא מניות",
+      "value": "1376"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות מניות",
+      "value": "1377"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות אג\"ח ללא מניות",
+      "value": "1378"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות אג\"ח ללא מניות ",
+      "value": "1485"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל בניהול אישי",
+      "value": "1486"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב השתלמות בניהול אישי",
+      "value": "1487"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל אג\"ח ממשלת ישראל",
+      "value": "1386"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות אג\"ח ממשלת ישראל",
+      "value": "1387"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל כספי",
+      "value": "1394"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל אג\"ח ממשלות",
+      "value": "1395"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות כספי",
+      "value": "1398"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות  אג\"ח ממשלות",
+      "value": "1399"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות שקלי טווח קצר",
+      "value": "1370"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים  - טווח קצר",
+      "value": "1372"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות אג\"ח צמוד מדד",
+      "value": "1348"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות מניות",
+      "value": "1350"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות שקלי טווח קצר",
+      "value": "1351"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל שקלי טווח קצר",
+      "value": "1334"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול אג\"ח ללא מניות ",
+      "value": "1335"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל קופה לפנסיה תקציבית",
+      "value": "1296"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מקפת תקציבית",
+      "value": "1304"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם לפנסיה תקציבית מסלול אג\"ח",
+      "value": "1309"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תקציבית",
+      "value": "1284"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות כללי ב'",
+      "value": "1290"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות אג\"ח עד 15% במניות",
+      "value": "558"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות כללי",
+      "value": "579"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים סלע",
+      "value": "1276"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל אג\"ח ממשלת ישראל",
+      "value": "1209"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמותאג\"ח ממשלת ישראל",
+      "value": "1210"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי פיצויים סל מניות",
+      "value": "1211"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות אג\"ח ללא מניות",
+      "value": "1240"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מקפת דמי מחלה",
+      "value": "1161"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל אג\"ח",
+      "value": "1078"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות אג\"ח",
+      "value": "1084"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם השתלמות כללי",
+      "value": "1093"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם פיצויים כללי",
+      "value": "1094"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי פיצויים סל אג\"ח",
+      "value": "1095"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות אג\"ח עד 15% מניות",
+      "value": "1100"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים אג\"ח ללא מניות",
+      "value": "1107"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל פאסיבי- מדדי מניות",
+      "value": "989"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מחלה",
+      "value": "1008"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מסלול חו\"ל",
+      "value": "1034"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות כללי",
+      "value": "964"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות מניות",
+      "value": "968"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל רבת מסלולים",
+      "value": "820"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "בר א",
+      "value": "539"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל לבני 60 ומעלה",
+      "value": "551"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל דקל",
+      "value": "857"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים שקלי טווח קצר",
+      "value": "858"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים אג\"ח ממשלתי ישראלי",
+      "value": "859"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים מניות",
+      "value": "863"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות שקלי טווח קצר",
+      "value": "864"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות אג\"ח ממשלתי ישראלי",
+      "value": "865"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות מניות",
+      "value": "869"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם מרפא קופה מרכזית לדמי מחלה",
+      "value": "872"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל שקלי",
+      "value": "876"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל מניות",
+      "value": "877"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות כללי",
+      "value": "880"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות מניות",
+      "value": "883"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים - רבת מסלולים",
+      "value": "885"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים - כללי",
+      "value": "886"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש בטחון",
+      "value": "923"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מסלול מניות",
+      "value": "961"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם פיצויים אג\"ח עד 15% במניות",
+      "value": "588"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל-מסלולית",
+      "value": "614"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים רב מסלולית- סנונית",
+      "value": "682"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הדס",
+      "value": "684"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות שקלי טווח קצר",
+      "value": "715"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות אג\"ח ללא מניות",
+      "value": "716"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל קמ\"פ מסלול מניות ",
+      "value": "739"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל קמ\"פ מסלול אג\"ח צמוד מדד",
+      "value": "741"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל קמ\"פ מסלול שקלי",
+      "value": "742"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל קמ\"פ אג\"ח עד 15% מניות",
+      "value": "743"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל-מרכזית לפיצויים",
+      "value": "745"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול מניות",
+      "value": "761"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מסלול מניות",
+      "value": "763"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל הלכה",
+      "value": "767"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות כהלכה",
+      "value": "768"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש פיצויים שוהם כהלכה",
+      "value": "769"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים שקלי",
+      "value": "801"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים מחקה מדדי מניות",
+      "value": "804"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים צמוד מדד",
+      "value": "806"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמולה מבטיחת תשואה",
+      "value": "528"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש ביטחון מבטיח תשואה 5.5%",
+      "value": "529"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות כללי",
+      "value": "456"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות  כללי פאסיבי",
+      "value": "481"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות אג\"ח עד 20% מניות ",
+      "value": "416"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל לבני 60 ומעלה",
+      "value": "401"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים עד 15% מניות",
+      "value": "384"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל אג\"ח ללא מניות",
+      "value": "385"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "קרן השתלמות לעובדי בנק ישראל",
+      "value": "289"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "בר",
+      "value": "263"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל פאסיבי לבני 50 ומטה",
+      "value": "9905"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל פאסיבי לבני 50 עד 60",
+      "value": "9917"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "דיסקונט לפיצויים",
+      "value": "239"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל פיצויים למעסיק",
+      "value": "241"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס מרכזית לפיצויים",
+      "value": "242"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב אגוד תגמולים 50 עד 60",
+      "value": "9854"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש ביטחון מבטיח תשואה 4.5%",
+      "value": "120"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר מניות",
+      "value": "127"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר שקלי טווח קצר",
+      "value": "128"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל ברזל",
+      "value": "152"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות כללי",
+      "value": "154"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל קמ\"פ מסלול כללי ",
+      "value": "155"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות אג\"ח",
+      "value": "199"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל אג\"ח ללא מניות",
+      "value": "223"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל לבני  50-60",
+      "value": "103"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר אג\"ח ",
+      "value": "117"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות אשראי ואג\"ח אקטיבי",
+      "value": "15243"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות מתמחים בניהול אקטיבי מניות",
+      "value": "15244"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים אשראי ואג\"ח אקטיבי",
+      "value": "15245"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מניות אקטיבי",
+      "value": "15246"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה אשראי ואג\"ח אקטיבי",
+      "value": "15251"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מניות מניות",
+      "value": "15252"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס פנסיה תקציבית ",
+      "value": "9484"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "נייר אמריקאי",
+      "value": "328"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב אגוד תגמולים 60 ומעלה",
+      "value": "9553"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל להשקעה אג\"ח עד 10% מניות",
+      "value": "7981"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל להשקעה אג\"ח עד 10% מניות",
+      "value": "8520"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל פאסיבי לבני 60 ומעלה",
+      "value": "8624"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב אגוד תגמולים עד 50",
+      "value": "9552"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל חו\"ל",
+      "value": "12088"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב אגוד תגמולים משולב סחיר",
+      "value": "14262"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב אגוד תגמולים עוקב מדדים גמיש",
+      "value": "14263"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל מסלול עוקב מדדים גמיש",
+      "value": "14282"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות אג\"ח עד 15% מניות",
+      "value": "2252"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות אג\"ח עד 25% מניות",
+      "value": "1190"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות מעל 6 שנות וותק ",
+      "value": "1353"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול שקלי",
+      "value": "1368"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות מסלול שקלי",
+      "value": "1369"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול אג\"ח קונצרני",
+      "value": "1484"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל אג\"ח עד 25% מניות ",
+      "value": "101"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס גמל אג\"ח עד 15% מניות",
+      "value": "211"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול אג\"ח עד 20% מניות ",
+      "value": "502"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות עד 6 שנות וותק",
+      "value": "554"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות לטווח ארוך",
+      "value": "566"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הפניקס השתלמות לטווח קצר",
+      "value": "686"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל גמל מסלול אג\"ח עד 10% מניות ",
+      "value": "762"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות אג\"ח עד 10% מניות ",
+      "value": "764"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל אג\"ח עד 25% מניות",
+      "value": "874"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב דש השתלמות אג\"ח צמוד מדד",
+      "value": "881"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מיטב גמל שקלי טווח קצר",
+      "value": "948"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל מניות בישראל",
+      "value": "1079"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות מניות בישראל",
+      "value": "1085"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר אג\"ח עד 15% מניות",
+      "value": "12541"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים אג\"ח עד 25% במניות",
+      "value": "12957"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל לתגמולים ולפיצויים חו\"ל",
+      "value": "862"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות חו\"ל",
+      "value": "868"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי גמל IRA בניהול אישי",
+      "value": "2113"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אינפיניטי השתלמות IRA בניהול אישי",
+      "value": "2114"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות לבני 60 ומעלה",
+      "value": "470"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות אג\"ח עד 10% מניות",
+      "value": "599"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות לבני 50 ומטה",
+      "value": "7253"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל השתלמות לבני 50 עד 60",
+      "value": "7254"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - מדד \"מניות תל אביב 35\"",
+      "value": "8695"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - אג\"ח ממשלת ישראל, צמוד מדד לטווח של 5-10 שנים",
+      "value": "8696"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - אג\"ח ממשלתי שקלי בריבית קבועה",
+      "value": "8697"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים - מדד \"תל בונד 20\"",
+      "value": "8698"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות -מדד \"מניות תל אביב 35\"",
+      "value": "8701"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות- אג\"ח ממשלת ישראל, צמוד מדד ",
+      "value": "8702"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור השתלמות אג\"ח ממשלתי שקלי בריבית קבועה",
+      "value": "8703"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "\"מור השתלמות מדד \"תל בונד 20\"",
+      "value": "8704"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור גמל השתלמות מעורב מחקה מדדים",
+      "value": "9676"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלפא מור תגמולים מעורב מחקה מדדים",
+      "value": "9677"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופות גמל להשקעה כללי פאסיבי",
+      "value": "11938"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל השתלמות אג\"ח",
+      "value": "2115"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מגדל גמל להשקעה חו\"ל ",
+      "value": "7933"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מסלול מחקה מדד ת\"א 35",
+      "value": "7957"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מסלול מחקה מדד תל בונד 20",
+      "value": "7960"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מסלול מחקה מדד אג\"ח ממשלתי, צמודות מדד ממשלתי לטווח 5-10 שנים",
+      "value": "7961"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "מור קופת גמל להשקעה מסלול מחקה מדד אג\"ח ממשלתי, לא צמודות בריבית קבועה",
+      "value": "7962"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל גמל לעתיד אג\"ח ממשלתי",
+      "value": "7990"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "הראל השתלמות אג\"ח קונצרני ",
+      "value": "8058"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר מדד",
+      "value": "124"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר אג\"ח עד 25% מניות ",
+      "value": "253"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "אלטשולר שחם גמל אג\"ח עד 15% במניות",
+      "value": "472"
+    },
+    {
+      "__type": "CompareKupotGemelBLL+KupotNames",
+      "label": "כלל תמר שקלים",
+      "value": "592"
+    }
+  ]
+}
