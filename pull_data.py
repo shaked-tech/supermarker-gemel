@@ -136,7 +136,9 @@ def save_csv(rows, period, pull_date):
             writer.writerow(row)
 
     latest = DATA_DIR / "gemel_latest.csv"
-    latest.write_bytes(filepath.read_bytes())
+    if latest.is_symlink() or latest.exists():
+        latest.unlink()
+    latest.symlink_to(filepath.name)
 
     return filepath
 
